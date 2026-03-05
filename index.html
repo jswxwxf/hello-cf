@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cloudflare Git 集成测试</title>
+  <!-- 引入 Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* 强制锁定 HTML 和 BODY 的高度，确保垂直居中生效 */
+    html,
+    body {
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+    }
+
+    body {
+      background: radial-gradient(circle at top right, #f8fafc, #f1f5f9);
+      display: grid;
+      place-items: center;
+    }
+  </style>
+</head>
+
+<body class="m-0">
+  <main
+    class="max-w-md w-full bg-white rounded-2xl shadow-xl shadow-slate-200/60 p-8 border border-slate-100 transform transition-all hover:scale-[1.01]">
+    <div class="flex flex-col items-center text-center space-y-6">
+      <!-- 装饰性图标 -->
+      <div class="w-20 h-20 bg-blue-50 rounded-full flex items-center justify-center text-blue-500 mb-2">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-10 h-10" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+        </svg>
+      </div>
+
+      <h1 class="text-3xl font-bold text-slate-800 tracking-tight">
+        Cloudflare Git <span class="text-blue-600">集成测试</span>
+      </h1>
+
+      <div class="space-y-3">
+        <p class="text-lg text-slate-600 font-medium">
+          It works!
+        </p>
+        <p class="text-sm text-slate-400 leading-relaxed">
+          您的自动化部署流程已经成功配置，现在每次提交代码都会自动触发同步。
+        </p>
+      </div>
+
+      <!-- 状态标签 -->
+      <div class="flex items-center space-x-2 pt-2">
+        <span class="relative flex h-3 w-3">
+          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+          <span class="relative inline-flex rounded-full h-3 w-3 bg-green-500"></span>
+        </span>
+        <span class="text-xs font-semibold text-slate-500 uppercase tracking-wider">系统正常</span>
+      </div>
+    </div>
+  </main>
+</body>
+
+</html>
